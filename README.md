@@ -1,36 +1,75 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# User Dashboard
+
+Simple user dashboard built with Next.js, TypeScript and Tailwind CSS. Fetches users from JSONPlaceholder API and lets you add, search, and delete users locally.
+
+## Features
+- Display users from API
+- Search by name or email
+- User details page
+- Add new user with form
+- Delete user with confirmation
+- Dark/Light mode
+- Smooth animations
+- Loading skeletons
+- Responsive design
+- Form validation (React Hook Form + Zod)
+- Toast notifications
+
+## Tech Stack
+- Next.js 15
+- TypeScript
+- Tailwind CSS v4
+- Shadcn/UI
+- Zustand (State management)
+- React Query (API handling)
+- Axios
+- React Hook Form + Zod
+- Framer Motion (Animations)
+- React Toastify
+- React Loading Skeleton
 
 ## Getting Started
 
-First, run the development server:
-
 ```bash
+# Install dependencies
+npm install
+
+# Copy env file
+cp .env.local
+
+# Run dev server
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open `http://localhost:3000` in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Usage
+- **View users**: All users loaded from API
+- **Search**: Type name or email to filter
+- **Add user**: Click Add User → Fill form
+- **Delete user**: Click trash icon on user card
+- **User details**: Click on any user card
+- **Theme toggle**: Top-right button
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Project Structure
+```
+src/
+├── app/                        # Pages & co-located components
+│   ├── components/            # Dashboard components
+│   ├── user/[id]/components/  # User detail components
+│   └── api/                   # Axios config & API methods
+├── components/                # Shared components
+├── hooks/                     # Custom hooks
+├── store/                     # Zustand stores
+└── types/                     # TypeScript types
+```
 
-## Learn More
+## Build
 
-To learn more about Next.js, take a look at the following resources:
+```bash
+npm run build
+npm start
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## License
+MIT
